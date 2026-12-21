@@ -2632,6 +2632,8 @@ Kinnear（1922）报告了在Tingri采集到本种的一号标本，Vaurie（197
 
 **记录状态：** 确认
 
+附图的论文（[Li et al.，2012](https://kns.cnki.net/kcms2/article/abstract?v=awjERuZtcvZmLdkCK3hIOEmiI0AHdqmQnDl5wJ8vPWCWuKosNBLFfkbGgycsROrkTbQagow-yOXr9JQlf1SKnjN6b6Z4tPWFo8SylK8ikHV6Hw8OOj4RqZnIwBif5oE2bhw2A3-Tj09IRbt1-UqskHeerQWCYVDL-DZXxX0G8Hoj5Z2c03Hxgw==)）
+
 [附照片的公民科学记录](https://ebird.org/checklist/S246919490)
 
 ------------------------------------------------------------------------
@@ -3047,6 +3049,8 @@ Kinnear（1922）报告了在Tingri采集到本种的一号标本，Vaurie（197
 **6721. 鸦嘴卷尾 *Dicrurus annectens* — 鸦嘴卷尾**
 
 **记录状态：** 确认
+
+[石胜超等（2015）](https://doi.org/10.13859/j.cjz.201504021)报告了本种，但没有提供照片
 
 [附照片的公民科学记录](https://ebird.org/checklist/S334334999)
 
