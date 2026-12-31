@@ -2228,9 +2228,9 @@ Kinnear（1922）报告了在Tingri采集到本种的一号标本，Vaurie（197
 
 **3109. 草原鹞 *Circus macrourus* — 草原鹞**
 
-**记录状态：** 可能
+**记录状态：** 确认
 
-Ludlow（1928）于1926年10月17日在江孜采集了本种的标本，应藏于[Natural History Museum, London](https://data.nhm.ac.uk/media/01e30434-bd7a-46ed-841b-ec8ae410e5e7)，但没有该标本的电子档案
+Ludlow（1928）于1926年10月17日在江孜采集了本种的标本，应藏于[Natural History Museum, London](https://data.nhm.ac.uk/dataset/collection-specimens/resource/05ff2255-c38a-40c9-b657-4ccb55ab2feb/record/7481681)
 
 ------------------------------------------------------------------------
 
@@ -2292,9 +2292,9 @@ Ludlow（1928）于1926年10月17日在江孜采集了本种的标本，应藏�
 
 **3145. 白眼鵟鹰 *Butastur teesa* — 白眼鵟鹰**
 
-**记录状态：** 可能
+**记录状态：** 确认
 
-Ludlow（1928）于1926年4月1日在江孜采集了本种的标本，应藏于[Natural History Museum, London](https://data.nhm.ac.uk/media/01e30434-bd7a-46ed-841b-ec8ae410e5e7)，但没有该标本的电子档案
+Ludlow（1928）于1926年4月1日在江孜采集了本种的标本，应藏于[Natural History Museum, London](https://data.nhm.ac.uk/dataset/collection-specimens/resource/05ff2255-c38a-40c9-b657-4ccb55ab2feb/record/7481679)
 
 ------------------------------------------------------------------------
 
@@ -2758,11 +2758,9 @@ Ludlow（1928）于1926年4月1日在江孜采集了本种的标本，应藏于[
 
 **4007. 灰背隼 *Falco columbarius* — 灰背隼**
 
-**记录状态：** 可能
+**记录状态：** 确认
 
-Ludlow（1928）于1923年11月19日在江孜采集了本种的标本，现藏于[Natural History Museum, London](https://data.nhm.ac.uk/object/1500f45a-fd21-4881-863a-79a254ac444f)，但没有标本照片
-
-Vaurie（1972）也检视了这一号标本
+Ludlow（1928）于1923年11月19日在江孜采集了本种的标本，现藏于[Natural History Museum, London](https://data.nhm.ac.uk/dataset/collection-specimens/resource/05ff2255-c38a-40c9-b657-4ccb55ab2feb/record/10435313)
 
 ------------------------------------------------------------------------
 
